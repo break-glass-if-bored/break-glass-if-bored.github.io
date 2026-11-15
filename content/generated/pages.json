@@ -148,7 +148,9 @@
       "weapons",
       "beginner-guide",
       "codes",
-      "tier-list"
+      "tier-list",
+      "banquet-hall-secret",
+      "brainrots-secret"
     ],
     "lastReviewed": "2026-11-08"
   },
@@ -732,5 +734,232 @@
       "codes"
     ],
     "lastReviewed": "2026-11-08"
+  },
+  {
+    "enabled": true,
+    "slug": "sandbox-mode",
+    "pageType": "article",
+    "navLabel": "Sandbox Mode",
+    "title": "Break Glass If Bored Sandbox Mode Guide (2026)",
+    "description": "Explore Break Glass If Bored Sandbox Mode with practical experiments for gravity, walk speed, and weapon strength, plus tips for getting started.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Break Glass If Bored Sandbox Mode: How to Play",
+      "lead": "Break Glass If Bored Sandbox Mode is for experimenting with the museum's physics. Nebula's Sandbox Mode & Ragdolls preview names three adjustable settings: gravity, walk speed, and weapon strength. Start with one weapon and one intact display, then change one setting at a time so you can see what it does."
+    },
+    "sections": [
+      {
+        "id": "getting-started",
+        "heading": "How to Get Started with Sandbox Mode",
+        "intro": "Open Nebula's Break Glass If Bored on Roblox and look for Sandbox Mode in the in-game update announcement or mode options. If the option is missing, rejoin for a fresh session and check the announcement before searching the museum for an entrance.",
+        "steps": [
+          {
+            "heading": "Pick a test object",
+            "description": "Start with a small glass object, such as a vase, and use a weapon you can aim consistently."
+          },
+          {
+            "heading": "Try an ordinary break",
+            "description": "Check the starting settings and take a swing or shot. Notice where the pieces fall and how much of the display breaks."
+          },
+          {
+            "heading": "Change one setting",
+            "description": "Repeat the same hit on an intact matching object from the same spot. Return that setting to its starting value before trying a different one."
+          }
+        ]
+      },
+      {
+        "id": "sandbox-settings",
+        "heading": "Sandbox Settings and What They Change",
+        "table": {
+          "caption": "Three settings to try first",
+          "columns": ["Setting", "What to watch", "Try this"],
+          "rows": [
+            ["Gravity", "How quickly pieces fall", "Lower gravity and watch the fragments from a single vase before they reach the floor."],
+            ["Walk speed", "How quickly you move through a wing", "Walk the same stretch of hallway at two settings and compare how easy it is to stop at a display."],
+            ["Weapon strength", "How an impact changes when you adjust the weapon's power", "Hit matching intact targets from the same distance, once at each strength setting."]
+          ]
+        }
+      },
+      {
+        "id": "experiments",
+        "heading": "Things to Try in Sandbox Mode",
+        "bullets": [
+          "Compare the same break at your starting gravity and at lower gravity. Use a display high enough off the floor to see how long its fragments stay in the air.",
+          "Try a slower walk speed on a route with tight turns between displays. See how easily you can line up a close-range swing without overshooting the target.",
+          "Try two strength settings on matching targets. Keep your weapon and angle the same, and check whether the higher setting changes how much breaks in one hit.",
+          "If you visit the glass ragdoll wing featured in the same preview, watch how a ragdoll moves before and after a limb breaks. Use a single hit so you can see which impact produced the reaction."
+        ]
+      },
+      {
+        "id": "museum-progression",
+        "heading": "Sandbox Mode and Normal Museum Progression",
+        "paragraphs": [
+          "Use the regular museum when your goal is to earn cash by breaking exhibits, spend it on weapons, or hunt for wing secrets. Use Sandbox Mode to test how the same room feels under different settings. Check the mode's in-game rules before relying on an experiment for cash, badge, or leaderboard progress."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I open Sandbox Mode in Break Glass If Bored?",
+        "answer": "Launch the Roblox experience and check the Sandbox Mode & Ragdolls update announcement or the options in your session. If the mode is missing, try a fresh session and check the current announcement for access instructions."
+      },
+      {
+        "question": "Which Sandbox Mode setting should I change first?",
+        "answer": "Try gravity first. Keep your walk speed and weapon strength steady, then watch how the pieces from one break fall at different gravity settings."
+      },
+      {
+        "question": "Which mode should I use to earn money for weapons?",
+        "answer": "Use the normal museum. The regular progression loop pays you for breaking museum property and lets you spend the cash on weapons."
+      }
+    ],
+    "relatedSlugs": ["beginner-guide", "weapons"],
+    "lastReviewed": "2026-11-15"
+  },
+  {
+    "enabled": true,
+    "slug": "banquet-hall-secret",
+    "pageType": "article",
+    "navLabel": "Banquet Hall",
+    "title": "Break Glass If Bored Banquet Hall Secret Guide",
+    "description": "Find the Banquet Hall in Break Glass If Bored, check the Bottoms Up badge, and use a focused checklist to search the room and troubleshoot your attempt.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Break Glass If Bored Banquet Hall Secret Guide",
+      "lead": "The Banquet Hall secret in Break Glass If Bored is tied to the Bottoms Up badge. Start by checking whether you already own the badge. If you still need it, make sure Banquet Hall is in your museum and scout the room before breaking the displays."
+    },
+    "sections": [
+      {
+        "id": "find-banquet-hall",
+        "heading": "How to Find Banquet Hall",
+        "intro": "If the wing is missing from your museum, return to the Reception kiosk and look for Banquet Hall among your available wings. Place it in your layout if you have access, then follow the room name. The Diner and Saloon are separate wings with their own secrets.",
+        "table": {
+          "caption": "Banquet Hall secret checklist",
+          "columns": ["Where", "What to do", "What to check"],
+          "rows": [
+            ["Reception kiosk", "Find and place Banquet Hall if it is available to you.", "Banquet Hall is in your museum layout."],
+            ["Banquet Hall", "Read any room clues and inspect displays while they are intact.", "Pick out any labeled or interactive object before testing it."],
+            ["Roblox badges", "Look for Bottoms Up after a promising attempt.", "The badge confirms your account found the Banquet Hall secret."]
+          ]
+        }
+      },
+      {
+        "id": "search-the-room",
+        "heading": "What to Check Inside Banquet Hall",
+        "paragraphs": [
+          "Make one pass without swinging. Read any signs or interaction prompts you can see from the entrance, then look at the displays from the sides so the larger pieces do not hide smaller objects. If a clue points to a display, test that one first.",
+          "For a targeted attempt, use a bat on a single object and pause to check the result. A wide-area weapon can break several nearby objects in the same hit, making it harder to tell what caused a change. Bottoms Up gives you the badge name to look for. The badge description leaves the target and interaction sequence open."
+        ]
+      },
+      {
+        "id": "bottoms-up-badge",
+        "heading": "How to Check the Bottoms Up Badge",
+        "paragraphs": [
+          "Bottoms Up is the completion badge for finding this wing's secret. Match that exact name in your earned Roblox badges. If you owned it before entering, the badge already records completion. Check your weapons separately if you came to see which tools are available to equip."
+        ]
+      },
+      {
+        "id": "retry-banquet-hall",
+        "heading": "What to Do If Bottoms Up Does Not Appear",
+        "paragraphs": [
+          "If your first attempt left the hall full of broken props, rewind the museum and head back to Banquet Hall. Compare the intact layout with what you remember breaking. On the next attempt, test one object or prompt at a time and check the badge before continuing through the room."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which badge goes with the Banquet Hall secret?",
+        "answer": "Bottoms Up is the Roblox badge for finding the Banquet Hall secret."
+      },
+      {
+        "question": "Where is Banquet Hall if I can't see it?",
+        "answer": "Check the Reception kiosk for Banquet Hall and place the wing if it is available in your layout options."
+      },
+      {
+        "question": "Does the Bottoms Up badge tell me which object to break?",
+        "answer": "The badge description identifies the wing. Look for clues inside Banquet Hall and use the badge to check whether your attempt succeeded."
+      }
+    ],
+    "relatedSlugs": ["secrets", "weapons", "brainrots-secret"],
+    "lastReviewed": "2026-11-15"
+  },
+  {
+    "enabled": true,
+    "slug": "brainrots-secret",
+    "pageType": "guide",
+    "navLabel": "Brainrots",
+    "title": "Break Glass If Bored Brainrots Secret & Badge Guide",
+    "description": "Find the wooden drum in Break Glass If Bored's Brainrots wing, break it with a bat, and check for Brainrot Roulette and the Keep the Beat badge.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Break Glass If Bored Brainrots Secret: How to Unlock",
+      "lead": "For the Break Glass If Bored Brainrots secret, head to the far-left corner of the Brainrots wing by the blue wall panels. Break the wooden log drum on the checkered floor with a bat, then look for Brainrot Roulette in your weapons and Keep the Beat in your Roblox badges."
+    },
+    "sections": [
+      {
+        "id": "drum-location",
+        "heading": "Where to Find the Brainrots Drum",
+        "intro": "Walk into the wing and turn left. Look down beside the bright blue wall panels for a wooden drum lying horizontally on the checkered floor. The floor-level drum is easy to miss if you scan only the raised displays.",
+        "table": {
+          "caption": "Brainrots secret at a glance",
+          "columns": ["What to check", "What to look for"],
+          "rows": [
+            ["Room", "Brainrots wing, far-left corner by the blue wall panels"],
+            ["Object", "Wooden log drum on the checkered floor"],
+            ["Action", "Hit the drum with a bat until it breaks"],
+            ["Weapon", "Brainrot Roulette"],
+            ["Badge", "Keep the Beat"]
+          ]
+        }
+      },
+      {
+        "id": "unlock-steps",
+        "heading": "How to Unlock the Brainrots Secret",
+        "steps": [
+          {
+            "heading": "Enter the Brainrots wing",
+            "description": "If the wing is missing, check the Reception kiosk and place Brainrots in your museum if it is among your available wings."
+          },
+          {
+            "heading": "Break the wooden drum",
+            "description": "Equip a bat and walk right up to the drum by the blue panels. Aim directly at the wood. Treyex Gaming's walkthrough describes breaking it in about two hits. Use the drum breaking as your cue to stop."
+          },
+          {
+            "heading": "Check the weapon and badge",
+            "description": "Look for Brainrot Roulette in your weapons and Keep the Beat in your earned Roblox badges. If you already have the badge, check your weapons before trying the drum again."
+          }
+        ]
+      },
+      {
+        "id": "weapon-and-badge",
+        "heading": "Brainrot Roulette and the Keep the Beat Badge",
+        "paragraphs": [
+          "Keep the Beat is the Roblox badge for finding the Brainrots secret. The player walkthrough names Brainrot Roulette as the drum's reward and describes it spawning randomized soundboard props. Try the weapon more than once to see what it can spawn."
+        ]
+      },
+      {
+        "id": "drum-troubleshooting",
+        "heading": "If the Wooden Drum Does Not Trigger",
+        "paragraphs": [
+          "If you're swinging and the drum stays intact, move closer and turn toward the side of the log. The blue panels help you find the corner. The bat needs to reach the wooden object on the floor. If you cleared the room first and can't spot the drum, rewind the museum and go straight to the corner while the room is intact.",
+          "If the drum breaks and you miss a notification, check the weapons list and your earned badges before rewinding again."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need to play a rhythm for Keep the Beat?",
+        "answer": "The walkthrough earns the reward by breaking the wooden drum with the bat. Strike the drum until it breaks."
+      },
+      {
+        "question": "How many times do I hit the wooden drum?",
+        "answer": "The walkthrough reports about two bat hits. Watch for the drum to break and adjust your position if your swings are missing."
+      },
+      {
+        "question": "What is the Brainrots secret weapon called?",
+        "answer": "Look for Brainrot Roulette in your weapons. The badge for finding the wing's secret is Keep the Beat."
+      }
+    ],
+    "relatedSlugs": ["secrets", "weapons", "banquet-hall-secret"],
+    "lastReviewed": "2026-11-15"
   }
 ]

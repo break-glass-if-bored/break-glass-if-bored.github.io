@@ -228,6 +228,12 @@ export function scopedTemplateCss(skin:string,accentColorId?:string|null):string
     `#main-content th,#main-content td{border:1px solid ${borderCol};padding:10px 12px;text-align:left;vertical-align:top}`,
     `#main-content th{background:${thBg};font-weight:700}`,
     `@media(max-width:860px){.site-nav,.nav,.template-inner-row .site-nav{display:flex!important;flex-wrap:wrap!important;gap:6px!important;width:100%!important;margin-top:8px!important}}`,
+    ...(pack.skin === "resource" ? [
+      `.top .brand{flex-shrink:0}`,
+      `.top .nav{min-width:0;flex-wrap:wrap}`,
+      `.top .nav-link{white-space:nowrap}`,
+      `@media(max-width:640px){.top .head{flex-direction:column;align-items:flex-start;gap:0;padding-block:10px}.top .nav{max-width:100%;overflow:visible}}`,
+    ] : []),
   ].join("\n");
   const raw=extractStyle(home)+"\n"+extractStyle(inner)+"\n"+accentOverrideCss(pack.skin,paint)+"\n"+surfaceGuard;
   return scopeTemplateCss(raw,`body[data-fixed-template="${pack.skin}"]`);
